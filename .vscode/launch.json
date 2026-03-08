@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Send",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-send",
+            "program": "${workspaceFolder}/Send/bin/Debug/net10.0/Send",
+            "args": [],
+            "cwd": "${workspaceFolder}/Send",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        },
+        {
+            "name": "Receive",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-receive",
+            "program": "${workspaceFolder}/Receive/bin/Debug/net10.0/Receive",
+            "args": [],
+            "cwd": "${workspaceFolder}/Receive",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
+    ]
+}
